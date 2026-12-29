@@ -3,7 +3,7 @@ RUN, versi web
 Kode game, permen, jalan, kotak, tong, hiasan, musik, dan efek suara dibuat khusus untuk game ini.
 Aset dan kode dari proyek Unity lama tidak dipakai.
 
-Karakter Penjelajah: model dibuat khusus untuk game ini, memakai rangka dan animasi dari paket KayKit di bawah.
+Karakter Penjelajah dan Necis: model dibuat khusus untuk game ini, memakai rangka dan animasi dari paket KayKit di bawah.
 Karakter Beruang: "Barbarian" dari KayKit Adventurers Character Pack karya Kay Lousberg (www.kaylousberg.com), lisensi CC0 1.0.
 Mesin 3D: three.js, lisensi MIT, https://github.com/mrdoob/three.js/blob/dev/LICENSE
 Huruf: Chango dan Rubik, lisensi SIL Open Font License 1.1, https://openfontlicense.org
